@@ -17,9 +17,6 @@ Hardware security, how processors execute instructions, and how fault attacks an
 
 ## Contact
 
-[LinkedIn](PASTE-YOUR-LINKEDIN-URL) · [Email](mailto:PASTE-YOUR-EMAIL) · [Medium](PASTE-YOUR-MEDIUM-URL)
----
-
 ### 📫
 [LinkedIn](www.linkedin.com/in/itsmemhrnz) | [Email](mehrnaz.jalalifar.cs@gmail.com) | [Medium](https://medium.com/@itsmemehrnaz)
 
